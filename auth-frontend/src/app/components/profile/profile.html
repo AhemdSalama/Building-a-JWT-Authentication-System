@@ -1,0 +1,32 @@
+<div class="profile-container">
+  <div class="profile-card">
+    <h2>Your Profile</h2>
+    <p class="subtitle">Account Details</p>
+
+    @if (userData._id) {
+      <div class="user-details">
+        <div class="detail-group">
+          <label>Email</label>
+          <p>{{ userData.email }}</p>
+        </div>
+
+        <div class="detail-group">
+          <label>User ID</label>
+          <p>{{ userData._id }}</p>
+        </div>
+
+        <button (click)="onLogout()" class="btn-logout">Logout</button>
+      </div>
+    } @else {
+      @if (errorMessage) {
+        <div class="error-message">
+          {{ errorMessage }}
+        </div>
+      } @else {
+        <div class="loading-state">
+          <p>Loading profile...</p>
+        </div>
+      }
+    }
+  </div>
+</div>

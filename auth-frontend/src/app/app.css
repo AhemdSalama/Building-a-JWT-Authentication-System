@@ -1,0 +1,81 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-brand a {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0056b3;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-item {
+  color: #555;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #0056b3;
+}
+
+/* A hollow button for the Sign Up link to make it pop */
+.btn-primary-outline {
+  padding: 8px 18px;
+  color: #0056b3;
+  background-color: transparent;
+  border: 2px solid #0056b3;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-outline:hover {
+  background-color: #0056b3;
+  color: white;
+}
+
+/* A soft red button for the Logout action */
+.nav-btn-logout {
+  padding: 8px 18px;
+  background-color: #ffebee;
+  color: #c62828;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nav-btn-logout:hover {
+  background-color: #ffcdd2;
+}
+
+/* Ensures the area under the navbar fills the screen 
+  and removes the need for min-height: 100vh on individual components 
+*/
+.main-content {
+  min-height: calc(100vh - 65px);
+  background-color: #f4f7f6;
+}
